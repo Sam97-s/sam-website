@@ -225,6 +225,9 @@ html[lang="ar"] .cur-code{letter-spacing:0}
 .my-story-head{display:flex;align-items:center;gap:13px;margin-bottom:12px}
 .my-story-sign{flex:none;width:52px;height:52px;display:grid;place-items:center;font-size:26px;line-height:1;border-radius:50%;border:1px solid rgba(227,179,65,.5);background:radial-gradient(54px 42px at 50% 40%,rgba(227,179,65,.24),transparent 75%),var(--ink)}
 .my-story h3{font-size:28px;color:var(--gold2)}
+/* Brief — the short intro box under the Meet the Artist main title */
+.about-brief-title{font-size:28px;color:var(--gold2);margin-bottom:14px}
+#about>h2{margin-bottom:26px}
 .my-story p{margin:0;color:var(--paper);font-size:16.5px;line-height:1.75}
 @media(max-width:880px){.about-grid{grid-template-columns:1fr;gap:32px}.about-portrait{max-width:440px;margin:0 auto;width:100%}.my-story{width:100%;max-width:640px;margin:0 auto}}
 
@@ -620,6 +623,8 @@ dialog#lightbox::backdrop{background:rgba(10,6,18,.88);backdrop-filter:blur(6px)
 </section>
 
 <section class="wrap" id="about" data-nav-en="Meet the Artist" data-nav-ar="تعرّف على الفنانة">
+  <p class="kicker" data-en="Salama Alshaikh" data-ar="سلامة الشيخ">Salama Alshaikh</p>
+  <h2 data-en="Meet the Artist" data-ar="تعرّف على الفنانة">Meet the Artist</h2>
   <div class="toc" data-toc="about" role="navigation"></div>
   <div class="about-grid">
     <div class="about-left">
@@ -636,8 +641,7 @@ dialog#lightbox::backdrop{background:rgba(10,6,18,.88);backdrop-filter:blur(6px)
     </div>
     </div>
     <div class="toc-target" id="about-intro">
-      <p class="kicker" data-en="Salama Alshaikh" data-ar="سلامة الشيخ">Salama Alshaikh</p>
-      <h2 data-en="Meet the Artist" data-ar="تعرّف على الفنانة">Meet the Artist</h2>
+      <h3 class="about-brief-title" data-en="Brief" data-ar="نبذة">Brief</h3>
       <p class="lede" style="margin-bottom:0" data-en="I'm Salama Alshaikh — Sam is my artistic name. I'm a digital illustrator in Bahrain working remotely worldwide, specialising in fantasy, stylised and semi-realistic portraits and original characters. Every villain, warrior and strange little tomato here comes with a story attached." data-ar="أنا سلامة الشيخ — وSam اسمي الفني. رسامة رقمية من البحرين أشتغل عن بُعد حول العالم، متخصصة في الفانتازيا والبورتريه الستايلايزد وشبه الواقعي والشخصيات الأصلية. كل شرير ومحاربة وطماطة غريبة هنا وراها قصة.">I'm Salama Alshaikh — Sam is my artistic name. I'm a digital illustrator in Bahrain working remotely worldwide, specialising in fantasy, stylised and semi-realistic portraits and original characters. Every villain, warrior and strange little tomato here comes with a story attached.</p>
       <div class="link-row">
         <a class="btn btn-ghost" href="https://drive.google.com/file/d/1GSxZ2wfcms0ARVcz2cOBnlwfhqsi6rTV/view?usp=drivesdk" target="_blank" rel="noopener" data-en="Portfolio PDF 2024–2026 ↗" data-ar="بورتفوليو PDF ٢٠٢٤–٢٠٢٦ ↗">Portfolio PDF 2024–2026 ↗</a>
@@ -1407,7 +1411,7 @@ function tocItems(key){
   if(key==="about") return [
     {sign:"🖼️",label:{en:"Self-portrait",ar:"بورتريه ذاتي"},target:"about-portrait"},
     {sign:"📖",label:{en:"My Story",ar:"قصتي"},target:"about-story"},
-    {sign:"👋",label:{en:"Meet the Artist",ar:"تعرّف على الفنانة"},target:"about-intro"},
+    {sign:"👋",label:{en:"Brief",ar:"نبذة"},target:"about-intro"},
     {sign:"📋",label:{en:"Quick facts",ar:"معلومات سريعة"},target:"about-facts"}
   ];
   if(key==="contact") return [
